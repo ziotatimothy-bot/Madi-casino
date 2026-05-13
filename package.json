@@ -1,0 +1,17 @@
+{
+  "name": "madi-casino",
+  "version": "1.0.0",
+  "description": "Madi Casino Production Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "bcryptjs": "^2.4.3",
+    "axios": "^1.6.8",
+    "sqlite3": "^5.1.7",
+    "dotenv": "^16.4.5"
+  }
+}
